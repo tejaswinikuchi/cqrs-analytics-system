@@ -1,0 +1,8 @@
+aio-pika
+psycopg2-binary
+sqlalchemy
+python-dotenv
+pika
+psycopg2-binary
+sqlalchemy
+python-dotenv
